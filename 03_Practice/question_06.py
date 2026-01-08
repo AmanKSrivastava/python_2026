@@ -1,0 +1,6 @@
+num1 =int(input("Enter First Number: "))
+num2 = int(input("Enter Second Number: "))
+print("Sum: ", num1 + num2)
+print("Sub: ",  num1 - num2 )
+print("Multi: ",  num1 *num2)
+print("Division: ",  num1 /num2 )
